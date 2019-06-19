@@ -1,0 +1,16 @@
+# A few quick experiments with docker and quito.core
+
+The following commands will spin up a zeo cluster with two clients (instance1 and instance2 running on ports 8081 and 8082
+
+```
+docker run --name=zeo -d plone zeo 
+docker run -d --name=instance1 --link=zeo -e ZEO_ADDRESS=zeo:8080 -p 8081:8080 progsmart/quito.core:latest
+docker run -d --name=instance2 --link=zeo -e ZEO_ADDRESS=zeo:8080 -p 8082:8080 progsmart/quito.core:latest
+```
+
+To remove these instances you can address by name.
+```
+docker rm instance1
+docker rm instance2
+docker rm zeo
+```
