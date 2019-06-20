@@ -14,7 +14,7 @@ Once you are logged in you will see the organisations that you are associated wi
 Once you've select your organisation, you will be taken to the main screen. 
 ### Adding a new project
 If your organisation has no projects at the moment the screen will be empty.
-![home screen](https://github.com/calicoquito/quito.core/releases/download/pics/homescreen.jpg)
+![home screen](https://i.imgur.com/V2DwQdd.jpg)
 
 Click the **plus** icon at the bottom of the screen to begin adding a new project.
 
@@ -32,7 +32,7 @@ You can create individual tasks or import ready made **task lists**
 
 ## Individual Project Screen
 As you work on a project, you can visit the project screen to get a quick idea of the status of the project
-![Project status screen](https://github.com/calicoquito/quito.core/releases/download/pics/projectscreen-a.jpg)
+![Project status screen](https://i.imgur.com/AILtGi3.jpg)
 
 You can swipe to quickly get to the chat screen, here you can chat with other collaborators within the context of the project.
-![Chat screen](https://github.com/calicoquito/quito.core/releases/download/pics/projectscreen-b-chat.jpg)
+![Chat screen](https://i.imgur.com/wXwApos.jpg)
